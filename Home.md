@@ -6,7 +6,6 @@ Inspecting landings in a similar way is on the wish list.
 To use the program, download ttfGpx.js, ttfGpxUI.js, ttf.cs, trackThisFlight.html (or simply download the zip from GitHub)to any directory of your local PC. Then open trackThisFlight.html with your favorite browser. Or simply try it at  <https://www.venus-flytrap.de/trackThisFlight.html>
 You may then select any locally stored flight track (.gpx File) from the file dialogue.  
 
-
 ### Caveats
 * Not much attention has been spent on error handling or sanity checks and some simplifications have been made that may make the program fail
 
